@@ -2,7 +2,7 @@ Welcome to the CSE327-Project wiki!
 
 Meeting Agenda
 
-Date/Location: 30-October-2019 at 11:30 in NSU Study Hal
+Date/Location: 30-October-2019 at 11:30 in NSU Study Hall
 
 Information Updates/Reminders
 
